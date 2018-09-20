@@ -1,1 +1,0 @@
-The aim of the project is to prevent road side accident which cause by driver drowsy by monitoring the driver while he drive the vehicle and notify or alert him when he get into the drowsy hazard level. 

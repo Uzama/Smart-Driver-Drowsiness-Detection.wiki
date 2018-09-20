@@ -4,8 +4,10 @@ The senses said the 20% of road accidents are occur due to driver drowsiness. Ev
 The aim of the project is to prevent road side accident which cause by driver drowsy by monitoring the driver while he drive the vehicle and notify or alert him when he get into the drowsy hazard level. 
 
 
-
-
+### Thechnologies
+* Python as the core programming language
+* Computer Vision is used to track eye movement and road-line detection
+* Machine Learning Algorthims are used to find the driver drowsiness level using necessary data 
 
 
 

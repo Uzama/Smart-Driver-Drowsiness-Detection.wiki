@@ -10,9 +10,11 @@ The aim of the project is to prevent road side accident which cause by driver dr
 * Machine Learning Algorthims are used to find the driver drowsiness level using necessary data 
 
 
-
-
-
+### Components 
+* Raspberry pi 3 B
+* Two Camera compatible with Raspberry pi
+* Pulse Sensor
+* Buzzer
 
 
 ## Functional requirements
@@ -25,4 +27,5 @@ The aim of the project is to prevent road side accident which cause by driver dr
 * give required voltages to all the equipment been used including camera, alarm, sensors and raspberry pi.
 
 ## Non-functional requirements
--
+* Order Components 
+* Test the components before Use
